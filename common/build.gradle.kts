@@ -22,5 +22,5 @@ dependencies {
         "dev.architectury:architectury:${rootProject.property("architectury_api_version")}"
     )
 
-    implementation("net.conczin.mca:mca-common:7.7.33+1.21.1")
+    implementation("net.conczin.mca:mca-common:${rootProject.property("mca_version")}")
 }

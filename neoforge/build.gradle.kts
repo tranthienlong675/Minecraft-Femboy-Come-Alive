@@ -5,19 +5,9 @@ plugins {
 }
 
 repositories {
-    // KFF
-    maven {
-        name = "Kotlin for Forge"
-        setUrl("https://thedarkcolour.github.io/KotlinForForge/")
-    }
     maven {
         name = "NeoForged"
         url = uri("https://maven.neoforged.net/releases")
-    }
-
-    maven {
-        name = "Modrinth"
-        setUrl("https://api.modrinth.com/maven")
     }
 
     maven {
@@ -63,11 +53,8 @@ dependencies {
         isTransitive = false
     }
 
-    //implementation("thedarkcolour:kotlinforforge-neoforge:${rootProject.property("kotlin_for_forge_version")}")
-
-    //implementation("maven.modrinth:minecraft-comes-alive-reborn:${rootProject.property("mca_version")}")
-    implementation("net.conczin.mca:mca-neoforge:7.7.33+1.21.1")
-    //implementation("net.conczin.mca:mca-common:7.7.33+1.21.1")
+//    implementation("net.conczin.mca:mca-neoforge:${rootProject.property("mca_version")}")
+    implementation("net.conczin.mca:mca-common:${rootProject.property("mca_version")}")
 }
 
 tasks.processResources {
@@ -81,7 +68,7 @@ tasks.processResources {
                 "mod_name" to rootProject.property("mod_name"),
                 "architectury" to rootProject.property("architectury_api_version"),
                 "minecraft_version" to rootProject.property("minecraft_version"),
-                //"kff" to rootProject.property("kotlin_for_forge_version")
+                "mca_version" to rootProject.property("mca_version")
             )
         )
     }

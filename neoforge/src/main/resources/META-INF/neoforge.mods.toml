@@ -9,7 +9,7 @@ version = "${version}"
 displayName = "${mod_name}"
 authors = "alumi-railgun"
 description = '''
-An Addon that add Arch Linux user to MCA Reborn
+An Addon that adds Femboy trait to MCA Reborn
 '''
 logoFile = "villager-astolfo.png"
 
@@ -31,6 +31,13 @@ side = "BOTH"
 modId = "architectury"
 type = "required"
 versionRange = "[${architectury},)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "mca"
+type = "required"
+versionRange = "[${mca_version},)"
 ordering = "AFTER"
 side = "BOTH"
 

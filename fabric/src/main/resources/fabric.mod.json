@@ -28,7 +28,7 @@
     "java": ">=21",
     "architectury": ">=${architectury}",
     "fabric-api": "*",
-    "mca": "*"
+    "mca": ">=${mca_version}"
   },
   "suggests": {
     "another-mod": "*"

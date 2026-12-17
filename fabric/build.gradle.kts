@@ -48,11 +48,7 @@ dependencies {
         isTransitive = false
     }
 
-    //modImplementation("net.fabricmc:fabric-language-kotlin:${rootProject.property("fabric_language_kotlin_version")}")
-
-    //modImplementation("maven.modrinth:minecraft-comes-alive-reborn:${rootProject.property("mca_version")}")
-    //implementation("net.conczin.mca:mca-fabric:7.7.33+1.21.1")
-    implementation("net.conczin.mca:mca-common:7.7.33+1.21.1")
+    implementation("net.conczin.mca:mca-common:${rootProject.property("mca_version")}")
 }
 
 tasks.processResources {
@@ -83,6 +79,11 @@ tasks.processResources {
         rootProject.property("architectury_api_version")
     )
 
+    inputs.property(
+        "mca_version",
+        rootProject.property("mca_version")
+    )
+
     filesMatching("fabric.mod.json") {
         expand(
             mutableMapOf(
@@ -92,6 +93,7 @@ tasks.processResources {
                 "architectury" to rootProject.property("architectury_api_version"),
                 "minecraft_version" to rootProject.property("minecraft_version"),
                 "fabric_loader_version" to rootProject.property("fabric_loader_version"),
+                "mca_version" to rootProject.property("mca_version")
             )
         )
     }
