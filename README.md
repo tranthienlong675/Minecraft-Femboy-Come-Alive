@@ -9,7 +9,7 @@
 
 ## Dependencies:
 * Minecraft 1.21.1 (NeoForge/Fabric)
-* MCA Reborn >=7.8.1
+* MCA Reborn >=7.8.1-1.21.1
 
 ## Development:
 * Any contribution is welcome. You can suggest new feature, report bug or create pull request.
