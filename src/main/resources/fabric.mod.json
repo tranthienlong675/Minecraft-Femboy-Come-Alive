@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "mfca",
+	"version": "${version}",
+	"name": "Minecraft Femboy Come Alive",
+	"description": "An addon that adds Femboy trait to MCA Reborn",
+	"authors": [
+		"Alumi Railgun"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/mfca/villager-astolfo.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.alumi.mfca.MFCA"
+		]
+	},
+	"mixins": [
+		"mfca.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"mca": ">=${mca_version}"
+	}
+}
